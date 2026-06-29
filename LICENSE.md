@@ -1,4 +1,4 @@
-# 
+# Élite AI Resume Builder plugins. Con escalabilidad de la IA y IA en la nube — optimizado para el máximo rendimiento.
 
 
 
